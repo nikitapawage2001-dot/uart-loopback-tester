@@ -4,11 +4,11 @@ Check whether a serial port returns a six-byte binary pattern unchanged. The C p
 
 ## Try it without hardware
 
-On Linux with GCC, Make and Python 3 installed, run
+On Linux with GCC, Make and the glibc development headers installed, run
 
     make test
 
-The Python tests use a pseudo-terminal to simulate a split echo, a corrupted byte and a partial reply. The mismatch and timeout messages are expected. Look for three tests and OK. Each test also checks that the original port settings were restored.
+The C tests in `test.c` use a pseudo-terminal to simulate a split echo, a corrupted byte and a partial reply. The mismatch and timeout messages are expected. Look for `3/3 tests passed`. Each test also checks that the original port settings were restored.
 
 ## Test a USB UART adapter
 
